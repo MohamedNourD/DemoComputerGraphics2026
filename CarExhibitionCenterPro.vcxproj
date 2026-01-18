@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{ff0fc930-2118-4b2e-a339-54120c08733a}</ProjectGuid>
+    <RootNamespace>CarExhibitionCenterPro</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>C:\Users\DELL\Desktop\binaries\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>C:\Users\DELL\Desktop\binaries\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\BodyMiddle.cpp" />
+    <ClCompile Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\FrontEnd.cpp" />
+    <ClCompile Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\RearEnd.cpp" />
+    <ClCompile Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\RoofTop.cpp" />
+    <ClCompile Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\Wheel.cpp" />
+    <ClCompile Include="AccessRoads.cpp" />
+    <ClCompile Include="BackConnector.cpp" />
+    <ClCompile Include="Car.cpp" />
+    <ClCompile Include="CarExhibitionCenterPro.cpp" />
+    <ClCompile Include="CeremonialAxis.cpp" />
+    <ClCompile Include="ChargingStation.cpp" />
+    <ClCompile Include="CityBackground.cpp" />
+    <ClCompile Include="CollisionSystem.cpp" />
+    <ClCompile Include="ConnectorBase.cpp" />
+    <ClCompile Include="ConnectorSystem.cpp" />
+    <ClCompile Include="DisplayPodium.cpp" />
+    <ClCompile Include="Door.cpp" />
+    <ClCompile Include="EcoWing.cpp" />
+    <ClCompile Include="EcoWingInterior.cpp" />
+    <ClCompile Include="EntranceGate.cpp" />
+    <ClCompile Include="Environment.cpp" />
+    <ClCompile Include="Forecourt.cpp" />
+    <ClCompile Include="FPSCamera.cpp" />
+    <ClCompile Include="FrontConnector.cpp" />
+    <ClCompile Include="Grid.cpp" />
+    <ClCompile Include="HighwayTraffic.cpp" />
+    <ClCompile Include="LandscapeZones.cpp" />
+    <ClCompile Include="LightingManager.cpp" />
+    <ClCompile Include="LuxuryWing.cpp" />
+    <ClCompile Include="LuxuryWingInterior.cpp" />
+    <ClCompile Include="Materials.cpp" />
+    <ClCompile Include="OutdoorShowcase.cpp" />
+    <ClCompile Include="ParkingZones.cpp" />
+    <ClCompile Include="PedestrianZones.cpp" />
+    <ClCompile Include="PlazaLayout.cpp" />
+    <ClCompile Include="PlazaPaths.cpp" />
+    <ClCompile Include="PlazaRing.cpp" />
+    <ClCompile Include="PrimaryRoadLoop.cpp" />
+    <ClCompile Include="RoadNetwork.cpp" />
+    <ClCompile Include="Rotunda.cpp" />
+    <ClCompile Include="RotundaInterior.cpp" />
+    <ClCompile Include="RotundaLighting.cpp" />
+    <ClCompile Include="SceneConfig.cpp" />
+    <ClCompile Include="ServiceBuilding.cpp" />
+    <ClCompile Include="SiteGround.cpp" />
+    <ClCompile Include="SiteContext.cpp" />
+    <ClCompile Include="Material.cpp" />
+    <ClCompile Include="SitePlatform.cpp" />
+    <ClCompile Include="SportWing.cpp" />
+    <ClCompile Include="SportWingInterior.cpp" />
+    <ClCompile Include="StreetFurniture.cpp" />
+    <ClCompile Include="StreetLights.cpp" />
+    <ClCompile Include="TransitionBelt.cpp" />
+    <ClCompile Include="UrbanSurroundings.cpp" />
+    <ClCompile Include="UrbanWing.cpp" />
+    <ClCompile Include="UrbanInterior.cpp" />
+    <ClCompile Include="WingBase.cpp" />
+    <ClCompile Include="World.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\BodyMiddle.h" />
+    <ClInclude Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\FrontEnd.h" />
+    <ClInclude Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\RearEnd.h" />
+    <ClInclude Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\RoofTop.h" />
+    <ClInclude Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\Wheel.h" />
+    <ClInclude Include="AccessRoads.h" />
+    <ClInclude Include="BackConnector.h" />
+    <ClInclude Include="Car.h" />
+    <ClInclude Include="CarInteraction.h" />
+    <ClInclude Include="CeremonialAxis.h" />
+    <ClInclude Include="ChargingStation.h" />
+    <ClInclude Include="CityBackground.h" />
+    <ClInclude Include="CollisionSystem.h" />
+    <ClInclude Include="ConnectorBase.h" />
+    <ClInclude Include="ConnectorSystem.h" />
+    <ClInclude Include="DisplayPodium.h" />
+    <ClInclude Include="Door.h" />
+    <ClInclude Include="EcoWing.h" />
+    <ClInclude Include="EcoWingInterior.h" />
+    <ClInclude Include="EntranceGate.h" />
+    <ClInclude Include="Environment.h" />
+    <ClInclude Include="ExternalZones.h" />
+    <ClInclude Include="Forecourt.h" />
+    <ClInclude Include="FPSCamera.h" />
+    <ClInclude Include="FrontConnector.h" />
+    <ClInclude Include="Grid.h" />
+    <ClInclude Include="GroundLevels.h" />
+    <ClInclude Include="HighwayTraffic.h" />
+    <ClInclude Include="InteractionSystem.h" />
+    <ClInclude Include="LandscapeZones.h" />
+    <ClInclude Include="LightingManager.h" />
+    <ClInclude Include="LuxuryWing.h" />
+    <ClInclude Include="LuxuryWingInterior.h" />
+    <ClInclude Include="Material.h" />
+    <ClInclude Include="Materials.h" />
+    <ClInclude Include="Model3DS.h" />
+    <ClInclude Include="OutdoorShowcase.h" />
+    <ClInclude Include="ParkingZones.h" />
+    <ClInclude Include="PedestrianZones.h" />
+    <ClInclude Include="PlazaLayout.h" />
+    <ClInclude Include="PlazaPaths.h" />
+    <ClInclude Include="PlazaRing.h" />
+    <ClInclude Include="PrimaryRoadLoop.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="RoadNetwork.h" />
+    <ClInclude Include="Rotunda.h" />
+    <ClInclude Include="RotundaInterior.h" />
+    <ClInclude Include="RotundaLighting.h" />
+    <ClInclude Include="SceneConfig.h" />
+    <ClInclude Include="ServiceBuilding.h" />
+    <ClInclude Include="SiteGround.h" />
+    <ClInclude Include="SiteContext.h" />
+    <ClInclude Include="SitePlatform.h" />
+    <ClInclude Include="SportWing.h" />
+    <ClInclude Include="SportWingInterior.h" />
+    <ClInclude Include="stb_image.h" />
+    <ClInclude Include="StreetFurniture.h" />
+    <ClInclude Include="StreetLights.h" />
+    <ClInclude Include="TransitionBelt.h" />
+    <ClInclude Include="UrbanSurroundings.h" />
+    <ClInclude Include="UrbanWing.h" />
+    <ClInclude Include="UrbanInterior.h" />
+    <ClInclude Include="WingBase.h" />
+    <ClInclude Include="World.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="CarExhibitionCenterPro.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,485 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\src">
+      <UniqueIdentifier>{a8c17e97-d722-41b6-a228-922925ab577a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\include">
+      <UniqueIdentifier>{2008196f-1680-46bc-a762-526147eb8303}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\include\camera">
+      <UniqueIdentifier>{364fe51d-a97b-4d51-ab0f-ecacf1bba295}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\camera">
+      <UniqueIdentifier>{43220b40-29ce-4e90-80f4-8b6ea8537f50}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\include\utils">
+      <UniqueIdentifier>{9746abab-53db-4711-8e67-540f126c0d68}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\utils">
+      <UniqueIdentifier>{e2ddf14e-1eb1-4e85-9ae1-6c62632d8596}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\include\architecture">
+      <UniqueIdentifier>{293d7550-0976-47ed-a5af-306400676c42}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\include\world">
+      <UniqueIdentifier>{b0ad6960-fc33-4843-9897-d5e6b07ea418}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\include\architecture\Rotunda">
+      <UniqueIdentifier>{4b33b35c-e05e-4c9a-8acf-e9aaf89dfb7d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\include\architecture\Wings">
+      <UniqueIdentifier>{67af415b-fc5e-4dc5-ab02-b0743dad2780}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\include\architecture\EntranceGate">
+      <UniqueIdentifier>{18242616-5120-4d44-8476-0788e37919c9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\include\architecture\Wings\BackWings">
+      <UniqueIdentifier>{850df1e9-bbd0-4e94-a593-f9826f0943e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\include\architecture\Wings\FrontWings">
+      <UniqueIdentifier>{70f8037d-da35-42b5-9786-b3f031b6fbf9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\architecture">
+      <UniqueIdentifier>{740fd173-767c-424a-99a5-38e79572e368}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\world">
+      <UniqueIdentifier>{2db89347-29be-466a-9543-a9c11d2ea577}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\architecture\EntranceGate">
+      <UniqueIdentifier>{d0d13f37-e7ab-4146-af5b-e7ea304737a5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\architecture\Wings">
+      <UniqueIdentifier>{16e072b8-8232-400e-9ec4-41af730b808c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\architecture\Rotunda">
+      <UniqueIdentifier>{b0587f7b-1443-4f85-a810-5281fcd75899}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\architecture\Wings\BackWings">
+      <UniqueIdentifier>{588dacef-eac6-479a-ae69-71b2fb0faaf5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\architecture\Wings\FrontWings">
+      <UniqueIdentifier>{54d39ba4-42c6-4a6a-be1d-7de6798b49d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\include\architecture\Plaza">
+      <UniqueIdentifier>{a04577e0-aa37-4cc1-b439-3e3b6556822b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\architecture\Plaza">
+      <UniqueIdentifier>{6ba16ca4-b4ea-41ee-808c-d4cd1137e9b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\architecture\Connectors">
+      <UniqueIdentifier>{13553ef0-4530-4189-85ad-4b21c3b289ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\include\architecture\Connectors">
+      <UniqueIdentifier>{0adfc246-3e6b-4305-aa76-f2bb2e0fe592}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\include\render">
+      <UniqueIdentifier>{0cf225f8-38c2-49e4-8fa1-1f9e7c37b6b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\render">
+      <UniqueIdentifier>{c4ef6463-0b38-4014-bfb8-eb5e570c7f3f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\include\architecture\Site">
+      <UniqueIdentifier>{8c5f80ed-6052-4dfa-a502-8f786697c23c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\architecture\Site">
+      <UniqueIdentifier>{b92d4b5f-d8a1-4b44-ac47-e45e2c5321b1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\include\architecture\Ground">
+      <UniqueIdentifier>{b37cade2-1c5f-4099-8081-3c826e844e35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\include\cars">
+      <UniqueIdentifier>{6e5b1517-ad9d-4cbd-9fca-fc45f3c8593f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\car">
+      <UniqueIdentifier>{29c6ab3c-c9d1-48ff-bf99-351027770660}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CarExhibitionCenterPro.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FPSCamera.cpp">
+      <Filter>Source Files\src\camera</Filter>
+    </ClCompile>
+    <ClCompile Include="Grid.cpp">
+      <Filter>Source Files\src\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Rotunda.cpp">
+      <Filter>Source Files\src\architecture\Rotunda</Filter>
+    </ClCompile>
+    <ClCompile Include="SportWing.cpp">
+      <Filter>Source Files\src\architecture\Wings\FrontWings</Filter>
+    </ClCompile>
+    <ClCompile Include="LuxuryWing.cpp">
+      <Filter>Source Files\src\architecture\Wings\BackWings</Filter>
+    </ClCompile>
+    <ClCompile Include="EcoWing.cpp">
+      <Filter>Source Files\src\architecture\Wings\BackWings</Filter>
+    </ClCompile>
+    <ClCompile Include="EntranceGate.cpp">
+      <Filter>Source Files\src\architecture\EntranceGate</Filter>
+    </ClCompile>
+    <ClCompile Include="World.cpp">
+      <Filter>Source Files\src\world</Filter>
+    </ClCompile>
+    <ClCompile Include="PlazaRing.cpp">
+      <Filter>Source Files\src\architecture\Plaza</Filter>
+    </ClCompile>
+    <ClCompile Include="PlazaPaths.cpp">
+      <Filter>Source Files\src\architecture\Plaza</Filter>
+    </ClCompile>
+    <ClCompile Include="Forecourt.cpp">
+      <Filter>Source Files\src\architecture\Plaza</Filter>
+    </ClCompile>
+    <ClCompile Include="PlazaLayout.cpp">
+      <Filter>Source Files\src\architecture\Plaza</Filter>
+    </ClCompile>
+    <ClCompile Include="ConnectorBase.cpp">
+      <Filter>Source Files\src\architecture\Connectors</Filter>
+    </ClCompile>
+    <ClCompile Include="FrontConnector.cpp">
+      <Filter>Source Files\src\architecture\Connectors</Filter>
+    </ClCompile>
+    <ClCompile Include="BackConnector.cpp">
+      <Filter>Source Files\src\architecture\Connectors</Filter>
+    </ClCompile>
+    <ClCompile Include="ConnectorSystem.cpp">
+      <Filter>Source Files\src\architecture\Connectors</Filter>
+    </ClCompile>
+    <ClCompile Include="SiteContext.cpp">
+      <Filter>Source Files\src\architecture\Plaza</Filter>
+    </ClCompile>
+    <ClCompile Include="Material.cpp">
+      <Filter>Source Files\src\render</Filter>
+    </ClCompile>
+    <ClCompile Include="SitePlatform.cpp">
+      <Filter>Source Files\src\architecture\Site</Filter>
+    </ClCompile>
+    <ClCompile Include="PrimaryRoadLoop.cpp">
+      <Filter>Source Files\src\architecture\Site</Filter>
+    </ClCompile>
+    <ClCompile Include="AccessRoads.cpp">
+      <Filter>Source Files\src\architecture\Site</Filter>
+    </ClCompile>
+    <ClCompile Include="ParkingZones.cpp">
+      <Filter>Source Files\src\architecture\Site</Filter>
+    </ClCompile>
+    <ClCompile Include="PedestrianZones.cpp">
+      <Filter>Source Files\src\architecture\Site</Filter>
+    </ClCompile>
+    <ClCompile Include="SiteGround.cpp">
+      <Filter>Source Files\src\architecture\Site</Filter>
+    </ClCompile>
+    <ClCompile Include="LandscapeZones.cpp">
+      <Filter>Source Files\src\architecture\Site</Filter>
+    </ClCompile>
+    <ClCompile Include="RoadNetwork.cpp">
+      <Filter>Source Files\src\architecture\Site</Filter>
+    </ClCompile>
+    <ClCompile Include="CeremonialAxis.cpp">
+      <Filter>Source Files\src\architecture\Rotunda</Filter>
+    </ClCompile>
+    <ClCompile Include="UrbanWing.cpp">
+      <Filter>Source Files\src\architecture\Wings\FrontWings</Filter>
+    </ClCompile>
+    <ClCompile Include="RotundaInterior.cpp">
+      <Filter>Source Files\src\architecture\Rotunda</Filter>
+    </ClCompile>
+    <ClCompile Include="RotundaLighting.cpp">
+      <Filter>Source Files\src\architecture\Rotunda</Filter>
+    </ClCompile>
+    <ClCompile Include="CollisionSystem.cpp">
+      <Filter>Source Files\src\architecture\Rotunda</Filter>
+    </ClCompile>
+    <ClCompile Include="Door.cpp">
+      <Filter>Source Files\src\architecture\Rotunda</Filter>
+    </ClCompile>
+    <ClCompile Include="SceneConfig.cpp">
+      <Filter>Source Files\src\world</Filter>
+    </ClCompile>
+    <ClCompile Include="SportWingInterior.cpp">
+      <Filter>Source Files\src\architecture\Wings\FrontWings</Filter>
+    </ClCompile>
+    <ClCompile Include="LuxuryWingInterior.cpp">
+      <Filter>Source Files\src\architecture\Wings\BackWings</Filter>
+    </ClCompile>
+    <ClCompile Include="DisplayPodium.cpp">
+      <Filter>Source Files\src\architecture\Wings\BackWings</Filter>
+    </ClCompile>
+    <ClCompile Include="LightingManager.cpp">
+      <Filter>Source Files\src\architecture\Wings\BackWings</Filter>
+    </ClCompile>
+    <ClCompile Include="WingBase.cpp">
+      <Filter>Source Files\src\architecture\Wings</Filter>
+    </ClCompile>
+    <ClCompile Include="EcoWingInterior.cpp">
+      <Filter>Source Files\src\architecture\Wings\BackWings</Filter>
+    </ClCompile>
+    <ClCompile Include="UrbanInterior.cpp">
+      <Filter>Source Files\src\architecture\Wings\FrontWings</Filter>
+    </ClCompile>
+    <ClCompile Include="Environment.cpp">
+      <Filter>Source Files\src\world</Filter>
+    </ClCompile>
+    <ClCompile Include="TransitionBelt.cpp">
+      <Filter>Source Files\src\world</Filter>
+    </ClCompile>
+    <ClCompile Include="StreetLights.cpp">
+      <Filter>Source Files\src\architecture\Site</Filter>
+    </ClCompile>
+    <ClCompile Include="ChargingStation.cpp">
+      <Filter>Source Files\src\architecture\Site</Filter>
+    </ClCompile>
+    <ClCompile Include="ServiceBuilding.cpp">
+      <Filter>Source Files\src\architecture\Site</Filter>
+    </ClCompile>
+    <ClCompile Include="CityBackground.cpp">
+      <Filter>Source Files\src\architecture\Site</Filter>
+    </ClCompile>
+    <ClCompile Include="UrbanSurroundings.cpp">
+      <Filter>Source Files\src\architecture\Site</Filter>
+    </ClCompile>
+    <ClCompile Include="StreetFurniture.cpp">
+      <Filter>Source Files\src\architecture\Site</Filter>
+    </ClCompile>
+    <ClCompile Include="OutdoorShowcase.cpp">
+      <Filter>Source Files\src\architecture\Site</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\BodyMiddle.cpp">
+      <Filter>Source Files\src\car</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\FrontEnd.cpp">
+      <Filter>Source Files\src\car</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\RearEnd.cpp">
+      <Filter>Source Files\src\car</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\RoofTop.cpp">
+      <Filter>Source Files\src\car</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\Wheel.cpp">
+      <Filter>Source Files\src\car</Filter>
+    </ClCompile>
+    <ClCompile Include="HighwayTraffic.cpp">
+      <Filter>Source Files\src\architecture\Site</Filter>
+    </ClCompile>
+    <ClCompile Include="Car.cpp">
+      <Filter>Source Files\src\car</Filter>
+    </ClCompile>
+    <ClCompile Include="Materials.cpp">
+      <Filter>Source Files\src\car</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="stb_image.h">
+      <Filter>Header Files\include</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FPSCamera.h">
+      <Filter>Header Files\include\camera</Filter>
+    </ClInclude>
+    <ClInclude Include="Grid.h">
+      <Filter>Header Files\include\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Rotunda.h">
+      <Filter>Header Files\include\architecture\Rotunda</Filter>
+    </ClInclude>
+    <ClInclude Include="WingBase.h">
+      <Filter>Header Files\include\architecture\Wings</Filter>
+    </ClInclude>
+    <ClInclude Include="LuxuryWing.h">
+      <Filter>Header Files\include\architecture\Wings\BackWings</Filter>
+    </ClInclude>
+    <ClInclude Include="EcoWing.h">
+      <Filter>Header Files\include\architecture\Wings\BackWings</Filter>
+    </ClInclude>
+    <ClInclude Include="SportWing.h">
+      <Filter>Header Files\include\architecture\Wings\FrontWings</Filter>
+    </ClInclude>
+    <ClInclude Include="UrbanWing.h">
+      <Filter>Header Files\include\architecture\Wings\FrontWings</Filter>
+    </ClInclude>
+    <ClInclude Include="EntranceGate.h">
+      <Filter>Header Files\include\architecture\EntranceGate</Filter>
+    </ClInclude>
+    <ClInclude Include="World.h">
+      <Filter>Header Files\include\world</Filter>
+    </ClInclude>
+    <ClInclude Include="PlazaLayout.h">
+      <Filter>Header Files\include\architecture\Plaza</Filter>
+    </ClInclude>
+    <ClInclude Include="PlazaRing.h">
+      <Filter>Header Files\include\architecture\Plaza</Filter>
+    </ClInclude>
+    <ClInclude Include="PlazaPaths.h">
+      <Filter>Header Files\include\architecture\Plaza</Filter>
+    </ClInclude>
+    <ClInclude Include="Forecourt.h">
+      <Filter>Header Files\include\architecture\Plaza</Filter>
+    </ClInclude>
+    <ClInclude Include="ConnectorSystem.h">
+      <Filter>Header Files\include\architecture\Connectors</Filter>
+    </ClInclude>
+    <ClInclude Include="BackConnector.h">
+      <Filter>Header Files\include\architecture\Connectors</Filter>
+    </ClInclude>
+    <ClInclude Include="FrontConnector.h">
+      <Filter>Header Files\include\architecture\Connectors</Filter>
+    </ClInclude>
+    <ClInclude Include="ConnectorBase.h">
+      <Filter>Header Files\include\architecture\Connectors</Filter>
+    </ClInclude>
+    <ClInclude Include="SiteContext.h">
+      <Filter>Header Files\include\architecture\Plaza</Filter>
+    </ClInclude>
+    <ClInclude Include="Material.h">
+      <Filter>Header Files\include\render</Filter>
+    </ClInclude>
+    <ClInclude Include="SitePlatform.h">
+      <Filter>Header Files\include\architecture\Site</Filter>
+    </ClInclude>
+    <ClInclude Include="PrimaryRoadLoop.h">
+      <Filter>Header Files\include\architecture\Site</Filter>
+    </ClInclude>
+    <ClInclude Include="AccessRoads.h">
+      <Filter>Header Files\include\architecture\Site</Filter>
+    </ClInclude>
+    <ClInclude Include="GroundLevels.h">
+      <Filter>Header Files\include\architecture\Ground</Filter>
+    </ClInclude>
+    <ClInclude Include="ExternalZones.h">
+      <Filter>Header Files\include\architecture\Site</Filter>
+    </ClInclude>
+    <ClInclude Include="ParkingZones.h">
+      <Filter>Header Files\include\architecture\Site</Filter>
+    </ClInclude>
+    <ClInclude Include="PedestrianZones.h">
+      <Filter>Header Files\include\architecture\Site</Filter>
+    </ClInclude>
+    <ClInclude Include="SiteGround.h">
+      <Filter>Header Files\include\architecture\Ground</Filter>
+    </ClInclude>
+    <ClInclude Include="LandscapeZones.h">
+      <Filter>Header Files\include\architecture\Ground</Filter>
+    </ClInclude>
+    <ClInclude Include="RoadNetwork.h">
+      <Filter>Header Files\include\architecture\Site</Filter>
+    </ClInclude>
+    <ClInclude Include="CeremonialAxis.h">
+      <Filter>Header Files\include\architecture\Rotunda</Filter>
+    </ClInclude>
+    <ClInclude Include="RotundaInterior.h">
+      <Filter>Header Files\include\architecture\Rotunda</Filter>
+    </ClInclude>
+    <ClInclude Include="RotundaLighting.h">
+      <Filter>Header Files\include\architecture\Rotunda</Filter>
+    </ClInclude>
+    <ClInclude Include="CollisionSystem.h">
+      <Filter>Header Files\include\architecture\Rotunda</Filter>
+    </ClInclude>
+    <ClInclude Include="InteractionSystem.h">
+      <Filter>Header Files\include\architecture\Rotunda</Filter>
+    </ClInclude>
+    <ClInclude Include="Door.h">
+      <Filter>Header Files\include\architecture\Rotunda</Filter>
+    </ClInclude>
+    <ClInclude Include="CarInteraction.h">
+      <Filter>Header Files\include\architecture\Rotunda</Filter>
+    </ClInclude>
+    <ClInclude Include="SceneConfig.h">
+      <Filter>Header Files\include\world</Filter>
+    </ClInclude>
+    <ClInclude Include="SportWingInterior.h">
+      <Filter>Header Files\include\architecture\Wings\FrontWings</Filter>
+    </ClInclude>
+    <ClInclude Include="LuxuryWingInterior.h">
+      <Filter>Header Files\include\architecture\Wings\BackWings</Filter>
+    </ClInclude>
+    <ClInclude Include="DisplayPodium.h">
+      <Filter>Header Files\include\architecture\Wings\BackWings</Filter>
+    </ClInclude>
+    <ClInclude Include="LightingManager.h">
+      <Filter>Header Files\include\architecture\Wings\BackWings</Filter>
+    </ClInclude>
+    <ClInclude Include="EcoWingInterior.h">
+      <Filter>Header Files\include\architecture\Wings\BackWings</Filter>
+    </ClInclude>
+    <ClInclude Include="UrbanInterior.h">
+      <Filter>Header Files\include\architecture\Wings\FrontWings</Filter>
+    </ClInclude>
+    <ClInclude Include="Model3DS.h">
+      <Filter>Header Files\include\cars</Filter>
+    </ClInclude>
+    <ClInclude Include="Environment.h">
+      <Filter>Header Files\include\world</Filter>
+    </ClInclude>
+    <ClInclude Include="TransitionBelt.h">
+      <Filter>Header Files\include\world</Filter>
+    </ClInclude>
+    <ClInclude Include="StreetLights.h">
+      <Filter>Header Files\include\architecture\Site</Filter>
+    </ClInclude>
+    <ClInclude Include="ChargingStation.h">
+      <Filter>Header Files\include\architecture\Site</Filter>
+    </ClInclude>
+    <ClInclude Include="ServiceBuilding.h">
+      <Filter>Header Files\include\architecture\Site</Filter>
+    </ClInclude>
+    <ClInclude Include="CityBackground.h">
+      <Filter>Header Files\include\architecture\Site</Filter>
+    </ClInclude>
+    <ClInclude Include="UrbanSurroundings.h">
+      <Filter>Header Files\include\architecture\Site</Filter>
+    </ClInclude>
+    <ClInclude Include="StreetFurniture.h">
+      <Filter>Header Files\include\architecture\Site</Filter>
+    </ClInclude>
+    <ClInclude Include="OutdoorShowcase.h">
+      <Filter>Header Files\include\architecture\Site</Filter>
+    </ClInclude>
+    <ClInclude Include="HighwayTraffic.h">
+      <Filter>Header Files\include\cars</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\BodyMiddle.h">
+      <Filter>Source Files\src\car</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\FrontEnd.h">
+      <Filter>Source Files\src\car</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\RearEnd.h">
+      <Filter>Source Files\src\car</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\RoofTop.h">
+      <Filter>Source Files\src\car</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\Downloads\Telegram Desktop\mainCar\Wheel.h">
+      <Filter>Source Files\src\car</Filter>
+    </ClInclude>
+    <ClInclude Include="Car.h">
+      <Filter>Source Files\src\car</Filter>
+    </ClInclude>
+    <ClInclude Include="Materials.h">
+      <Filter>Source Files\src\car</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="CarExhibitionCenterPro.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>
